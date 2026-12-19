@@ -5,7 +5,7 @@ and Hotwire Native.
 
 The application integrates with the existing Ruby on Rails backend.
 
-## Related repository
+## Related repositories
 
 Rails application:
 https://github.com/bohdanshvec/clash_tanks
@@ -33,7 +33,6 @@ tank_strategist_mobile/
 ├── ARCHITECTURE.md
 ├── PROGRESS.md
 ├── ROADMAP.md
-├── DAILY_WORK_PROMPT.md
 └── .gitignore
 ```
 
@@ -41,7 +40,7 @@ tank_strategist_mobile/
 
 Android is the first target platform.
 
-The application will use the existing Rails application for:
+The application uses the existing Rails application for:
 
 - authentication;
 - user accounts;
@@ -57,19 +56,27 @@ The Android application provides:
 - Android-specific capabilities;
 - mobile application lifecycle integration.
 
+## Android configuration
+
+- Language: Kotlin
+- Package name: `com.bohdanshvec.tankstrategist`
+- Compile SDK: 35
+- Target SDK: 35
+- Minimum SDK: 28
+- Android Gradle Plugin: 9.5.3
+- Gradle Wrapper: 9.6.0
+
 ## Development environment
 
-- Operating system: Ubuntu Linux
-- IDE: Android Studio
-- Language: Kotlin
-- Target device: physical Android smartphone
+Development is being moved to macOS.
 
-Android Emulator is optional. Development should not depend on it.
+The project should be tested on a physical Android smartphone.
+
+Android Emulator is not required.
 
 ## Documentation
 
 - `AGENTS.md` — development rules.
 - `ARCHITECTURE.md` — application architecture.
-- `PROGRESS.md` — completed work.
+- `PROGRESS.md` — completed work and current state.
 - `ROADMAP.md` — development plan.
-- `DAILY_WORK_PROMPT.md` — daily work instructions.

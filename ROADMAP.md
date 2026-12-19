@@ -12,30 +12,53 @@ Android — первая платформа. Архитектура должна
 
 ## Stage 1. Подготовка проекта
 
-- [ ] Создать отдельную локальную папку.
-- [ ] Инициализировать Git.
-- [ ] Создать GitHub-репозиторий.
-- [ ] Подключить remote.
-- [ ] Добавить документацию.
-- [ ] Сделать первый commit и push.
+- [x] Создать отдельную локальную папку.
+- [x] Инициализировать Git.
+- [x] Создать GitHub-репозиторий.
+- [x] Подключить remote.
+- [x] Добавить документацию.
+- [x] Подготовить корневой .gitignore.
+- [x] Сделать первый commit и push.
+
+**Статус: завершён.**
 
 ## Stage 2. Android development environment
 
-- [ ] Установить Android Studio.
-- [ ] Настроить Android SDK.
-- [ ] Настроить JDK и Gradle.
+- [x] Установить Android Studio на Ubuntu.
+- [x] Установить Android SDK.
+- [x] Установить Android SDK Platform 35-ext15.
+- [ ] Настроить Android Studio на Mac.
+- [ ] Настроить Android SDK на Mac.
+- [ ] Проверить Gradle JDK.
+- [ ] Проверить Gradle Sync.
 - [ ] Подключить физическое Android-устройство.
 - [ ] Проверить сборку тестового приложения.
 
+**Статус: частично завершён.**
+
+Продолжение настройки переносится на Mac из-за проблем
+с производительностью Android Studio на Ubuntu.
+
 ## Stage 3. Базовый Android-проект
 
-- [ ] Создать Kotlin-проект.
-- [ ] Настроить package name.
+- [x] Создать Kotlin-проект.
+- [x] Настроить package name.
+- [x] Настроить Compile SDK 35.
+- [x] Настроить Minimum SDK 28.
+- [x] Настроить Target SDK 35.
+- [x] Создать MainActivity.
+- [x] Создать AndroidManifest.xml.
+- [x] Создать базовый layout.
+- [x] Настроить Gradle Wrapper.
+- [x] Настроить Version Catalog.
+- [ ] Проверить первую успешную сборку.
 - [ ] Подключить Hotwire Native.
-- [ ] Настроить MainActivity.
+- [ ] Настроить MainActivity для Hotwire Native.
 - [ ] Настроить NavigatorHost.
 - [ ] Настроить стартовый URL.
 - [ ] Проверить запуск приложения.
+
+**Статус: базовый скелет создан, сборка не проверена.**
 
 ## Stage 4. Интеграция с Rails
 

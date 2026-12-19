@@ -1,46 +1,109 @@
-
-### PROGRESS.md
-
-Начальное состояние: репозиторий создан, Android Studio и проект ещё не настроены.
-
-```markdown
 # PROGRESS.md
 
 ## Текущее состояние
 
-**Проект начат. Подготовительный этап.**
+**Stage 1 завершён. Stage 2 выполнен частично. Stage 3 начат.**
 
-Создан отдельный репозиторий для Android-клиента Tank Strategist.
+Создан отдельный Android-репозиторий Tank Strategist Mobile.
+Создан базовый Kotlin-проект Android-приложения.
+Первый коммит отправлен на GitHub.
+
+## Репозиторий
+
+- GitHub: `bohdanshvec/tank_strategist_mobile`
+- Рабочая ветка: `main`
+- Последний коммит: `3785c1e`
+- Commit message: `Create initial Android project`
+- Первый push выполнен.
+- Рабочая копия на Ubuntu синхронизирована с GitHub.
 
 ## Выполнено
 
-- [x] Определена отдельная структура Android-репозитория.
-- [x] Определена связь с Rails-репозиторием.
-- [x] Выбран Kotlin.
-- [x] Выбран Hotwire Native.
-- [x] Определён Android-first подход.
-- [x] Подготовлены архитектурные принципы.
+### Подготовка репозитория
 
-## Окружение
+- [x] Создан отдельный Android-репозиторий.
+- [x] Настроен Git.
+- [x] Настроен SSH-доступ к GitHub.
+- [x] Созданы AGENTS.md, README.md, ARCHITECTURE.md,
+      PROGRESS.md и ROADMAP.md.
+- [x] Подготовлен корневой .gitignore.
+- [x] Создана папка android/.
+- [x] Создан первый Android-проект.
+- [x] Выполнен первый commit и push.
 
-- ОС: Ubuntu Linux.
-- CPU: Intel Core i3-5005U.
-- RAM: 3.7 GiB.
-- Swap: 2 GiB.
-- Свободное место: около 695 GiB.
-- Android Studio: ещё не установлена.
-- Android SDK: ещё не настроен.
-- Физическое Android-устройство: использовать для тестирования.
+### Android development environment
 
-## Текущий этап
+- [x] Android Studio установлена на Ubuntu.
+- [x] Android SDK установлен.
+- [x] Выбран Android SDK Platform 35-ext15.
+- [x] Установлены Android SDK Build-Tools.
+- [x] Установлены Android SDK Platform-Tools.
+- [x] Создан базовый Kotlin-проект.
 
-Подготовка локального репозитория, GitHub и документации.
+### Базовый Android-проект
+
+- [x] Название: Tank Strategist.
+- [x] Package name: com.bohdanshvec.tankstrategist.
+- [x] Язык: Kotlin.
+- [x] Создан MainActivity.
+- [x] Создан AndroidManifest.xml.
+- [x] Создан базовый layout.
+- [x] Настроен Gradle Wrapper.
+- [x] Настроен Version Catalog.
+- [x] Настроен корневой .gitignore.
+
+## Текущая конфигурация
+
+- Compile SDK: 35.
+- Target SDK: 35.
+- Minimum SDK: 28.
+- Android Gradle Plugin: 9.5.3.
+- Gradle Wrapper: 9.6.0.
+- Java compileOptions: 11.
+- Gradle JVM memory: 1024 MB.
+- Gradle parallel execution: disabled.
+- Gradle tooling parallel: disabled.
+
+## Установленное окружение Ubuntu
+
+- Android Studio: /opt/android-studio.
+- Android SDK: /home/dan/Android/Sdk.
+- Установлены SDK Platform 35-ext15 и Platform 37.
+- Установлены Build-Tools 36.0.0.
+- Установлены Platform-Tools 37.0.3.
+- Android Emulator установлен, но использовать его не планируется.
+
+## Ограничение текущей среды
+
+Android Studio на Ubuntu вызывает зависание ноутбука.
+
+Принято решение перенести дальнейшую разработку на другой ноутбук
+с macOS.
+
+Настройка Android Studio и Android SDK на Mac ещё не выполнена.
+
+Разработка должна продолжаться в том же GitHub-репозитории
+и ветке main.
+
+## Не выполнено
+
+- [ ] Настроить Android Studio на Mac.
+- [ ] Настроить Android SDK на Mac.
+- [ ] Проверить Gradle JDK.
+- [ ] Проверить Gradle Sync.
+- [ ] Выполнить первую успешную сборку.
+- [ ] Подключить физическое Android-устройство.
+- [ ] Проверить запуск базового приложения.
+- [ ] Подключить Hotwire Native.
+- [ ] Настроить NavigatorHost.
+- [ ] Настроить стартовый URL Rails-приложения.
 
 ## Следующий шаг
 
-1. Завершить создание документации.
-2. Создать GitHub-репозиторий.
-3. Подключить локальный Git.
-4. Сделать первый commit и push.
-5. Установить Android Studio.
-6. Создать минимальный Kotlin-проект.
+1. Подготовить Mac для Android-разработки.
+2. Клонировать репозиторий tank_strategist_mobile.
+3. Открыть папку android/ в Android Studio.
+4. Проверить Gradle JDK и Gradle Sync.
+5. Выполнить первую сборку приложения.
+6. Проверить запуск на физическом Android-устройстве.
+7. Перейти к подключению Hotwire Native.
